@@ -10,18 +10,6 @@ public enum Predicate
 
 ## Properties
 
-## predicate
-
-``` swift
-let predicate: Predicate
-```
-
-## subject
-
-``` swift
-let subject: Symbol
-```
-
 ## object
 
 ``` swift
@@ -32,4 +20,16 @@ let object: Symbol
 
 ``` swift
 var description: String
+```
+
+## subject
+
+``` swift
+let subject: Symbol
+```
+
+## predicate
+
+``` swift
+let predicate: Predicate
 ```

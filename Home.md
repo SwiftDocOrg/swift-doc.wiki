@@ -12,7 +12,6 @@
 # Protocols
 
   - [API](API)
-  - [Component](Component)
   - [Contextual](Contextual)
   - [Generic](Generic)
   - [Type](Type)

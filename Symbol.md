@@ -32,46 +32,6 @@ public convenience init(from decoder: Decoder) throws
 
 ## Properties
 
-## documentation
-
-``` swift
-let documentation: Documentation?
-```
-
-## path
-
-``` swift
-let path: String
-```
-
-## isDocumented
-
-``` swift
-var isDocumented: Bool
-```
-
-## id
-
-``` swift
-var id: ID = {
-        Identifier(pathComponents: context.compactMap {
-            ($0 as? Symbol)?.name ?? ($0 as? Extension)?.extendedType
-        }, name: name)
-    }()
-```
-
-## symbols
-
-``` swift
-let symbols: [Symbol]
-```
-
-## declaration
-
-``` swift
-let declaration: API
-```
-
 ## sourceLocation
 
 ``` swift
@@ -84,28 +44,10 @@ let sourceLocation: SourceLocation?
 let imports: [Import]
 ```
 
-## context
+## isDocumented
 
 ``` swift
-let context: [Contextual]
-```
-
-## conditions
-
-``` swift
-var conditions: [CompilationCondition] = context.compactMap { $0 as? CompilationCondition }
-```
-
-## \`extension\`
-
-``` swift
-var `extension`: Extension? = context.compactMap { $0 as? Extension }.first
-```
-
-## isPublic
-
-``` swift
-var isPublic: Bool
+var isDocumented: Bool
 ```
 
 ## name
@@ -114,12 +56,70 @@ var isPublic: Bool
 var name: String
 ```
 
-## Methods
-
-## \==(lhs:rhs:)
+## declaration
 
 ``` swift
-public static func ==(lhs: Symbol, rhs: Symbol) -> Bool
+let declaration: API
+```
+
+## conditions
+
+``` swift
+var conditions: [CompilationCondition] = context.compactMap { $0 as? CompilationCondition }
+```
+
+## symbols
+
+``` swift
+let symbols: [Symbol]
+```
+
+## id
+
+``` swift
+var id: ID = {
+        Identifier(pathComponents: context.compactMap {
+            ($0 as? Symbol)?.name ?? ($0 as? Extension)?.extendedType
+        }, name: name)
+    }()
+```
+
+## \`extension\`
+
+``` swift
+var `extension`: Extension? = context.compactMap { $0 as? Extension }.first
+```
+
+## context
+
+``` swift
+let context: [Contextual]
+```
+
+## documentation
+
+``` swift
+let documentation: Documentation?
+```
+
+## path
+
+``` swift
+let path: String
+```
+
+## isPublic
+
+``` swift
+var isPublic: Bool
+```
+
+## Methods
+
+## encode(to:)
+
+``` swift
+public func encode(to encoder: Encoder) throws
 ```
 
 ## hash(into:)
@@ -134,8 +134,8 @@ public func hash(into hasher: inout Hasher)
 public static func <(lhs: Symbol, rhs: Symbol) -> Bool
 ```
 
-## encode(to:)
+## \==(lhs:rhs:)
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public static func ==(lhs: Symbol, rhs: Symbol) -> Bool
 ```

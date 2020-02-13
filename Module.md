@@ -18,27 +18,10 @@ public init(name: String = "Anonymous", sourceFiles: [SourceFile])
 
 ## Properties
 
-## name
+## symbols
 
 ``` swift
-let name: String
-```
-
-## topLevelSymbols
-
-``` swift
-var topLevelSymbols: [Symbol] = {
-        return symbols.filter { $0.declaration is Type || $0.id.pathComponents.isEmpty }
-    }()
-```
-
-## baseClasses
-
-``` swift
-var baseClasses: [Symbol] = {
-        return symbols.filter { $0.declaration is Class &&
-                                typesInherited(by: $0).isEmpty }
-    }()
+let symbols: [Symbol]
 ```
 
 ## relationships
@@ -107,16 +90,33 @@ var relationships: [Relationship] = {
     }()
 ```
 
+## topLevelSymbols
+
+``` swift
+var topLevelSymbols: [Symbol] = {
+        return symbols.filter { $0.declaration is Type || $0.id.pathComponents.isEmpty }
+    }()
+```
+
+## baseClasses
+
+``` swift
+var baseClasses: [Symbol] = {
+        return symbols.filter { $0.declaration is Class &&
+                                typesInherited(by: $0).isEmpty }
+    }()
+```
+
+## name
+
+``` swift
+let name: String
+```
+
 ## sourceFiles
 
 ``` swift
 let sourceFiles: [SourceFile]
-```
-
-## symbols
-
-``` swift
-let symbols: [Symbol]
 ```
 
 ## Methods
@@ -139,22 +139,10 @@ public func typesConformed(by symbol: Symbol) -> [Symbol]
 public func members(of symbol: Symbol) -> [Symbol]
 ```
 
-## typesInherited(by:)
+## requirements(of:)
 
 ``` swift
-public func typesInherited(by symbol: Symbol) -> [Symbol]
-```
-
-## typesConforming(to:)
-
-``` swift
-public func typesConforming(to symbol: Symbol) -> [Symbol]
-```
-
-## conditionalCounterparts(of:)
-
-``` swift
-public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
+public func requirements(of symbol: Symbol) -> [Symbol]
 ```
 
 ## typesInheriting(from:)
@@ -163,8 +151,20 @@ public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
 public func typesInheriting(from symbol: Symbol) -> [Symbol]
 ```
 
-## requirements(of:)
+## typesInherited(by:)
 
 ``` swift
-public func requirements(of symbol: Symbol) -> [Symbol]
+public func typesInherited(by symbol: Symbol) -> [Symbol]
+```
+
+## conditionalCounterparts(of:)
+
+``` swift
+public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
+```
+
+## typesConforming(to:)
+
+``` swift
+public func typesConforming(to symbol: Symbol) -> [Symbol]
 ```

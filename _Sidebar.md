@@ -16,7 +16,6 @@
 <summary>Protocols</summary>
 
   - [API](API)
-  - [Component](Component)
   - [Contextual](Contextual)
   - [Generic](Generic)
   - [Type](Type)

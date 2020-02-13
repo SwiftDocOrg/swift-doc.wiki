@@ -10,18 +10,6 @@ public protocol Generic
 
 ## Requirements
 
-## genericRequirements
-
-``` swift
-var genericRequirements: [GenericRequirement]
-```
-
-## genericParameters
-
-``` swift
-var genericParameters: [GenericParameter]
-```
-
 ## Type
 
 ``` swift

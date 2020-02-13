@@ -8,15 +8,13 @@ public struct CompilationCondition: Hashable, Codable
 
 `Codable`, `Hashable`
 
-## Initializers
+## Properties
 
-## init(block:branch:)
+## branch
 
 ``` swift
-init(block: ConditionalCompilationBlock, branch: ConditionalCompilationBlock.Branch)
+let branch: ConditionalCompilationBlock.Branch
 ```
-
-## Properties
 
 ## description
 
@@ -28,10 +26,4 @@ var description: String
 
 ``` swift
 let block: ConditionalCompilationBlock
-```
-
-## branch
-
-``` swift
-let branch: ConditionalCompilationBlock.Branch
 ```

@@ -8,10 +8,6 @@ public struct SourceFile: Hashable, Codable
 
 `Codable`, `Hashable`, [`Contextual`](Contextual)
 
-## Nested Types
-
-[`Contextual.Symbol.Extension.CompilationCondition.SourceFile.Visitor`](Contextual_Symbol_Extension_CompilationCondition_SourceFile_Visitor)
-
 ## Initializers
 
 ## init(file:relativeTo:)
@@ -28,14 +24,14 @@ public init(file url: URL, relativeTo directory: URL) throws
 let imports: [Import]
 ```
 
-## symbols
-
-``` swift
-let symbols: [Symbol]
-```
-
 ## path
 
 ``` swift
 let path: String
+```
+
+## symbols
+
+``` swift
+let symbols: [Symbol]
 ```

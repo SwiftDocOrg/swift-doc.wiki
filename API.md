@@ -20,20 +20,20 @@ public protocol API: Declaration
 var name: String
 ```
 
-## name
-
-``` swift
-var name: String
-```
-
-## name
-
-``` swift
-var name: String
-```
-
 ## nonAccessModifiers
 
 ``` swift
 var nonAccessModifiers: [Modifier]
+```
+
+## name
+
+``` swift
+var name: String
+```
+
+## name
+
+``` swift
+var name: String
 ```

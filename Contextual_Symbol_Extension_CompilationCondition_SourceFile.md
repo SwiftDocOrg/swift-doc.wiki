@@ -18,16 +18,16 @@ public init(file url: URL, relativeTo directory: URL) throws
 
 ## Properties
 
-## path
-
-``` swift
-let path: String
-```
-
 ## symbols
 
 ``` swift
 let symbols: [Symbol]
+```
+
+## path
+
+``` swift
+let path: String
 ```
 
 ## imports

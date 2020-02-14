@@ -8,18 +8,62 @@ public enum Predicate
 
 `Codable`, `Hashable`, `String`
 
-## Properties
+## Enumeration Cases
 
-## object
+## overrides
 
 ``` swift
-let object: Symbol
+case overrides
 ```
+
+## defaultImplementationOf
+
+``` swift
+case defaultImplementationOf
+```
+
+## conformsTo
+
+``` swift
+case conformsTo
+```
+
+## requirementOf
+
+``` swift
+case requirementOf
+```
+
+## memberOf
+
+``` swift
+case memberOf
+```
+
+## optionalRequirementOf
+
+``` swift
+case optionalRequirementOf
+```
+
+## inheritsFrom
+
+``` swift
+case inheritsFrom
+```
+
+## Properties
 
 ## description
 
 ``` swift
 var description: String
+```
+
+## predicate
+
+``` swift
+let predicate: Predicate
 ```
 
 ## subject
@@ -28,8 +72,8 @@ var description: String
 let subject: Symbol
 ```
 
-## predicate
+## object
 
 ``` swift
-let predicate: Predicate
+let object: Symbol
 ```

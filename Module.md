@@ -18,10 +18,10 @@ public init(name: String = "Anonymous", sourceFiles: [SourceFile])
 
 ## Properties
 
-## symbols
+## sourceFiles
 
 ``` swift
-let symbols: [Symbol]
+let sourceFiles: [SourceFile]
 ```
 
 ## relationships
@@ -90,12 +90,10 @@ var relationships: [Relationship] = {
     }()
 ```
 
-## topLevelSymbols
+## symbols
 
 ``` swift
-var topLevelSymbols: [Symbol] = {
-        return symbols.filter { $0.declaration is Type || $0.id.pathComponents.isEmpty }
-    }()
+let symbols: [Symbol]
 ```
 
 ## baseClasses
@@ -113,36 +111,20 @@ var baseClasses: [Symbol] = {
 let name: String
 ```
 
-## sourceFiles
+## topLevelSymbols
 
 ``` swift
-let sourceFiles: [SourceFile]
+var topLevelSymbols: [Symbol] = {
+        return symbols.filter { $0.declaration is Type || $0.id.pathComponents.isEmpty }
+    }()
 ```
 
 ## Methods
-
-## optionalRequirements(of:)
-
-``` swift
-public func optionalRequirements(of symbol: Symbol) -> [Symbol]
-```
-
-## typesConformed(by:)
-
-``` swift
-public func typesConformed(by symbol: Symbol) -> [Symbol]
-```
 
 ## members(of:)
 
 ``` swift
 public func members(of symbol: Symbol) -> [Symbol]
-```
-
-## requirements(of:)
-
-``` swift
-public func requirements(of symbol: Symbol) -> [Symbol]
 ```
 
 ## typesInheriting(from:)
@@ -151,16 +133,34 @@ public func requirements(of symbol: Symbol) -> [Symbol]
 public func typesInheriting(from symbol: Symbol) -> [Symbol]
 ```
 
-## typesInherited(by:)
+## typesConformed(by:)
 
 ``` swift
-public func typesInherited(by symbol: Symbol) -> [Symbol]
+public func typesConformed(by symbol: Symbol) -> [Symbol]
 ```
 
 ## conditionalCounterparts(of:)
 
 ``` swift
 public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
+```
+
+## optionalRequirements(of:)
+
+``` swift
+public func optionalRequirements(of symbol: Symbol) -> [Symbol]
+```
+
+## requirements(of:)
+
+``` swift
+public func requirements(of symbol: Symbol) -> [Symbol]
+```
+
+## typesInherited(by:)
+
+``` swift
+public func typesInherited(by symbol: Symbol) -> [Symbol]
 ```
 
 ## typesConforming(to:)

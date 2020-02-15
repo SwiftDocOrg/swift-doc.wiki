@@ -16,14 +16,14 @@ public struct CompilationCondition: Hashable, Codable
 let block: ConditionalCompilationBlock
 ```
 
-## description
-
-``` swift
-var description: String
-```
-
 ## branch
 
 ``` swift
 let branch: ConditionalCompilationBlock.Branch
+```
+
+## description
+
+``` swift
+var description: String
 ```

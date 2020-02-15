@@ -18,10 +18,19 @@ public init(name: String = "Anonymous", sourceFiles: [SourceFile])
 
 ## Properties
 
-## sourceFiles
+## baseClasses
 
 ``` swift
-let sourceFiles: [SourceFile]
+var baseClasses: [Symbol] = {
+        return symbols.filter { $0.declaration is Class &&
+                                typesInherited(by: $0).isEmpty }
+    }()
+```
+
+## name
+
+``` swift
+let name: String
 ```
 
 ## relationships
@@ -90,25 +99,16 @@ var relationships: [Relationship] = {
     }()
 ```
 
+## sourceFiles
+
+``` swift
+let sourceFiles: [SourceFile]
+```
+
 ## symbols
 
 ``` swift
 let symbols: [Symbol]
-```
-
-## baseClasses
-
-``` swift
-var baseClasses: [Symbol] = {
-        return symbols.filter { $0.declaration is Class &&
-                                typesInherited(by: $0).isEmpty }
-    }()
-```
-
-## name
-
-``` swift
-let name: String
 ```
 
 ## topLevelSymbols
@@ -121,28 +121,16 @@ var topLevelSymbols: [Symbol] = {
 
 ## Methods
 
-## members(of:)
-
-``` swift
-public func members(of symbol: Symbol) -> [Symbol]
-```
-
-## typesInheriting(from:)
-
-``` swift
-public func typesInheriting(from symbol: Symbol) -> [Symbol]
-```
-
-## typesConformed(by:)
-
-``` swift
-public func typesConformed(by symbol: Symbol) -> [Symbol]
-```
-
 ## conditionalCounterparts(of:)
 
 ``` swift
 public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
+```
+
+## members(of:)
+
+``` swift
+public func members(of symbol: Symbol) -> [Symbol]
 ```
 
 ## optionalRequirements(of:)
@@ -157,14 +145,26 @@ public func optionalRequirements(of symbol: Symbol) -> [Symbol]
 public func requirements(of symbol: Symbol) -> [Symbol]
 ```
 
-## typesInherited(by:)
+## typesConformed(by:)
 
 ``` swift
-public func typesInherited(by symbol: Symbol) -> [Symbol]
+public func typesConformed(by symbol: Symbol) -> [Symbol]
 ```
 
 ## typesConforming(to:)
 
 ``` swift
 public func typesConforming(to symbol: Symbol) -> [Symbol]
+```
+
+## typesInherited(by:)
+
+``` swift
+public func typesInherited(by symbol: Symbol) -> [Symbol]
+```
+
+## typesInheriting(from:)
+
+``` swift
+public func typesInheriting(from symbol: Symbol) -> [Symbol]
 ```

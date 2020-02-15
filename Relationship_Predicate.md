@@ -10,10 +10,10 @@ public enum Predicate
 
 ## Enumeration Cases
 
-## overrides
+## conformsTo
 
 ``` swift
-case overrides
+case conformsTo
 ```
 
 ## defaultImplementationOf
@@ -22,16 +22,10 @@ case overrides
 case defaultImplementationOf
 ```
 
-## conformsTo
+## inheritsFrom
 
 ``` swift
-case conformsTo
-```
-
-## requirementOf
-
-``` swift
-case requirementOf
+case inheritsFrom
 ```
 
 ## memberOf
@@ -46,10 +40,16 @@ case memberOf
 case optionalRequirementOf
 ```
 
-## inheritsFrom
+## overrides
 
 ``` swift
-case inheritsFrom
+case overrides
+```
+
+## requirementOf
+
+``` swift
+case requirementOf
 ```
 
 ## Properties
@@ -58,6 +58,12 @@ case inheritsFrom
 
 ``` swift
 var description: String
+```
+
+## object
+
+``` swift
+let object: Symbol
 ```
 
 ## predicate
@@ -70,10 +76,4 @@ let predicate: Predicate
 
 ``` swift
 let subject: Symbol
-```
-
-## object
-
-``` swift
-let object: Symbol
 ```

@@ -14,26 +14,50 @@ public protocol API: Declaration
 
 ## Requirements
 
-## name
-
-``` swift
-var name: String
-```
-
-## name
-
-``` swift
-var name: String
-```
-
-## name
-
-``` swift
-var name: String
-```
-
 ## nonAccessModifiers
 
 ``` swift
 var nonAccessModifiers: [Modifier]
+```
+
+## name
+
+``` swift
+var name: String
+```
+
+## modifiers
+
+``` swift
+var modifiers: [Modifier]
+```
+
+## name
+
+``` swift
+var name: String
+```
+
+## keyword
+
+``` swift
+var keyword: String
+```
+
+## name
+
+``` swift
+var name: String
+```
+
+## attributes
+
+``` swift
+var attributes: [Attribute]
+```
+
+## name
+
+``` swift
+var name: String
 ```

@@ -10,6 +10,12 @@ public struct Identifier: Hashable
 
 ## Properties
 
+## pathComponents
+
+``` swift
+let pathComponents: [String]
+```
+
 ## description
 
 ``` swift
@@ -20,12 +26,6 @@ var description: String
 
 ``` swift
 let name: String
-```
-
-## pathComponents
-
-``` swift
-let pathComponents: [String]
 ```
 
 ## Methods

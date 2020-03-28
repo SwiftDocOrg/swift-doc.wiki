@@ -10,10 +10,10 @@ public struct Unknown: Hashable, Codable
 
 ## Properties
 
-## attributes
+## name
 
 ``` swift
-var attributes: [Attribute]
+let name: String
 ```
 
 ## keyword
@@ -22,14 +22,14 @@ var attributes: [Attribute]
 var keyword: String
 ```
 
+## attributes
+
+``` swift
+var attributes: [Attribute]
+```
+
 ## modifiers
 
 ``` swift
 var modifiers: [Modifier]
-```
-
-## name
-
-``` swift
-let name: String
 ```

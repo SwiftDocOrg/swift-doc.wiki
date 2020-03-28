@@ -10,6 +10,18 @@ public protocol Type: API
 
 ## Requirements
 
+## name
+
+``` swift
+var name: String
+```
+
+## inheritance
+
+``` swift
+var inheritance: [String]
+```
+
 ## inheritance
 
 ``` swift

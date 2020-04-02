@@ -6,7 +6,7 @@ public struct Unknown: Hashable, Codable
 
 ## Inheritance
 
-`Codable`, `Hashable`
+[`API`](API), `Codable`, `Hashable`, `Type`
 
 ## Properties
 
@@ -14,12 +14,6 @@ public struct Unknown: Hashable, Codable
 
 ``` swift
 let name: String
-```
-
-## keyword
-
-``` swift
-var keyword: String
 ```
 
 ## attributes
@@ -32,4 +26,10 @@ var attributes: [Attribute]
 
 ``` swift
 var modifiers: [Modifier]
+```
+
+## keyword
+
+``` swift
+var keyword: String
 ```

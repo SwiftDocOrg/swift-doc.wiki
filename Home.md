@@ -15,4 +15,4 @@
   - [API](API)
   - [Contextual](Contextual)
   - [Generic](Generic)
-  - [Type](Type)
+  - [Generic.Class.Enumeration.Function.Initializer.Structure.Subscript.Typealias.Type](Generic_Class_Enumeration_Function_Initializer_Structure_Subscript_Typealias_Type)

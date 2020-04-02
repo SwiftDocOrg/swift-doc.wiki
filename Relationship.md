@@ -6,11 +6,7 @@ public struct Relationship: Hashable, Codable
 
 ## Inheritance
 
-`Codable`, `Hashable`
-
-## Nested Types
-
-[`Relationship.Predicate`](Relationship_Predicate)
+`Codable`, `CustomStringConvertible`, `Hashable`
 
 ## Properties
 

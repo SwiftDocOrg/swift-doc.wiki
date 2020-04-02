@@ -40,6 +40,8 @@ let sourceFiles: [SourceFile]
 
 ``` swift
 var interface: Interface = {
-        Interface(imports: sourceFiles.flatMap { $0.imports }, symbols: sourceFiles.flatMap { $0.symbols })
+        let imports = sourceFiles.flatMap { $0.imports }
+        let symbols = sourceFiles.flatMap { $0.symbols }
+        return Interface(imports: imports, symbols: symbols)
     }()
 ```

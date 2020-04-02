@@ -6,20 +6,20 @@ public struct CompilationCondition: Hashable, Codable
 
 ## Inheritance
 
-`Codable`, `Hashable`
+`Codable`, [`Contextual`](Contextual), `CustomStringConvertible`, `Hashable`
 
 ## Properties
-
-## branch
-
-``` swift
-let branch: ConditionalCompilationBlock.Branch
-```
 
 ## block
 
 ``` swift
 let block: ConditionalCompilationBlock
+```
+
+## branch
+
+``` swift
+let branch: ConditionalCompilationBlock.Branch
 ```
 
 ## description

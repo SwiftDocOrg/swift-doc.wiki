@@ -8,22 +8,12 @@ public protocol API: Declaration
 
 `Declaration`
 
-## Conforming Types
-
-[`Generic.Class.Enumeration.Function.Initializer.Structure.Subscript.Typealias.Type`](Generic_Class_Enumeration_Function_Initializer_Structure_Subscript_Typealias_Type)
-
 ## Requirements
 
-## nonAccessModifiers
+## attributes
 
 ``` swift
-var nonAccessModifiers: [Modifier]
-```
-
-## name
-
-``` swift
-var name: String
+var attributes: [Attribute]
 ```
 
 ## modifiers
@@ -44,16 +34,22 @@ var name: String
 var keyword: String
 ```
 
+## nonAccessModifiers
+
+``` swift
+var nonAccessModifiers: [Modifier]
+```
+
 ## name
 
 ``` swift
 var name: String
 ```
 
-## attributes
+## name
 
 ``` swift
-var attributes: [Attribute]
+var name: String
 ```
 
 ## name

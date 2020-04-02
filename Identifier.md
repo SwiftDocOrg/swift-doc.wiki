@@ -6,7 +6,7 @@ public struct Identifier: Hashable
 
 ## Inheritance
 
-`Hashable`
+`CustomStringConvertible`, `Hashable`
 
 ## Properties
 
@@ -16,16 +16,16 @@ public struct Identifier: Hashable
 let pathComponents: [String]
 ```
 
-## description
-
-``` swift
-var description: String
-```
-
 ## name
 
 ``` swift
 let name: String
+```
+
+## description
+
+``` swift
+var description: String
 ```
 
 ## Methods

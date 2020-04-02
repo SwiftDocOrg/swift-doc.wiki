@@ -18,24 +18,49 @@ public required init(imports: [Import], symbols: [Symbol])
 
 ## Properties
 
+## imports
+
+``` swift
+let imports: [Import]
+```
+
 ## symbols
 
 ``` swift
 let symbols: [Symbol]
 ```
 
+## symbolsGroupedByIdentifier
+
+``` swift
+var symbolsGroupedByIdentifier: [Symbol.ID: [Symbol]] = {
+        return Dictionary(grouping: symbols, by: { $0.id })
+    }()
+```
+
+## symbolsGroupedByQualifiedName
+
+``` swift
+var symbolsGroupedByQualifiedName: [String: [Symbol]] = {
+        return Dictionary(grouping: symbols, by: { $0.id.description })
+    }()
+```
+
 ## topLevelSymbols
 
 ``` swift
 var topLevelSymbols: [Symbol] = {
-        return symbols.filter { $0.declaration is Type || $0.id.pathComponents.isEmpty }
+        return symbols.filter { $0.api is Type || $0.id.pathComponents.isEmpty }
     }()
 ```
 
-## imports
+## baseClasses
 
 ``` swift
-let imports: [Import]
+var baseClasses: [Symbol] = {
+        return symbols.filter { $0.api is Class &&
+            typesInherited(by: $0).isEmpty }
+    }()
 ```
 
 ## classHierarchies
@@ -69,9 +94,9 @@ var relationships: [Relationship] = {
             if let container = symbol.context.compactMap({ $0 as? Symbol }).last {
                 let predicate: Relationship.Predicate
 
-                switch container.declaration {
+                switch container.api {
                 case is Protocol:
-                    if symbol.declaration.modifiers.contains(where: { $0.name == "optional" }) {
+                    if symbol.api.modifiers.contains(where: { $0.name == "optional" }) {
                         predicate = .optionalRequirementOf
                     } else {
                         predicate = .requirementOf
@@ -84,9 +109,10 @@ var relationships: [Relationship] = {
             }
 
             if let `extension` = `extension` {
-                for extended in symbols.filter({ $0.declaration is Type &&  $0.id.matches(`extension`.extendedType) }) {
+                if let extended = symbols.first(where: { $0.api is Type &&  $0.id.matches(`extension`.extendedType) }) {
+
                     let predicate: Relationship.Predicate
-                    switch extended.declaration {
+                    switch extended.api {
                     case is Protocol:
                         predicate = .defaultImplementationOf
                     default:
@@ -97,17 +123,26 @@ var relationships: [Relationship] = {
                 }
             }
 
-            if let type = symbol.declaration as? Type {
-                let inheritance = Set((type.inheritance + (`extension`?.inheritance ?? [])).flatMap { $0.split(separator: "&").map { $0.trimmingCharacters(in: .whitespaces) } })
-                for name in inheritance {
-                    let inheritedTypes = symbols.filter({ ($0.declaration is Class || $0.declaration is Protocol) && $0.id.matches(name) })
+            if let type = symbol.api as? Type {
+                var inheritedTypeNames: Set<String> = []
+                inheritedTypeNames.formUnion(type.inheritance.flatMap { $0.split(separator: "&").map { $0.trimmingCharacters(in: .whitespaces) }
+                })
+
+                for `extension` in extensionsByExtendedType[symbol.id.description] ?? [] {
+                    inheritedTypeNames.formUnion(`extension`.inheritance)
+                }
+
+                inheritedTypeNames = Set(inheritedTypeNames.flatMap { $0.split(separator: "&").map { $0.trimmingCharacters(in: .whitespaces) } })
+
+                for name in inheritedTypeNames {
+                    let inheritedTypes = symbols.filter({ ($0.api is Class || $0.api is Protocol) && $0.id.description == name })
                     if inheritedTypes.isEmpty {
-                        let inherited = Symbol(declaration: Unknown(name: name), context: [], documentation: nil, sourceLocation: nil)
-                        relationships.insert(Relationship(subject: symbol, predicate: .inheritsFrom, object: inherited))
+                        let inherited = Symbol(api: Unknown(name: name), context: [], declaration: nil, documentation: nil, sourceLocation: nil)
+                        relationships.insert(Relationship(subject: symbol, predicate: .conformsTo, object: inherited))
                     } else {
                         for inherited in inheritedTypes {
                             let predicate: Relationship.Predicate
-                            if symbol.declaration is Class, inherited.declaration is Class {
+                            if symbol.api is Class, inherited.api is Class {
                                 predicate = .inheritsFrom
                             } else {
                                 predicate = .conformsTo
@@ -124,27 +159,28 @@ var relationships: [Relationship] = {
     }()
 ```
 
-## baseClasses
+## relationshipsBySubject
 
 ``` swift
-var baseClasses: [Symbol] = {
-        return symbols.filter { $0.declaration is Class &&
-            typesInherited(by: $0).isEmpty }
+var relationshipsBySubject: [Symbol.ID: [Relationship]] = {
+        Dictionary(grouping: relationships, by: { $0.subject.id })
+    }()
+```
+
+## relationshipsByObject
+
+``` swift
+var relationshipsByObject: [Symbol.ID: [Relationship]] = {
+        Dictionary(grouping: relationships, by: { $0.object.id })
     }()
 ```
 
 ## Methods
 
-## typesConforming(to:)
+## members(of:)
 
 ``` swift
-public func typesConforming(to symbol: Symbol) -> [Symbol]
-```
-
-## typesInheriting(from:)
-
-``` swift
-public func typesInheriting(from symbol: Symbol) -> [Symbol]
+public func members(of symbol: Symbol) -> [Symbol]
 ```
 
 ## requirements(of:)
@@ -153,10 +189,22 @@ public func typesInheriting(from symbol: Symbol) -> [Symbol]
 public func requirements(of symbol: Symbol) -> [Symbol]
 ```
 
-## members(of:)
+## optionalRequirements(of:)
 
 ``` swift
-public func members(of symbol: Symbol) -> [Symbol]
+public func optionalRequirements(of symbol: Symbol) -> [Symbol]
+```
+
+## typesInherited(by:)
+
+``` swift
+public func typesInherited(by symbol: Symbol) -> [Symbol]
+```
+
+## typesInheriting(from:)
+
+``` swift
+public func typesInheriting(from symbol: Symbol) -> [Symbol]
 ```
 
 ## typesConformed(by:)
@@ -165,20 +213,14 @@ public func members(of symbol: Symbol) -> [Symbol]
 public func typesConformed(by symbol: Symbol) -> [Symbol]
 ```
 
-## optionalRequirements(of:)
+## typesConforming(to:)
 
 ``` swift
-public func optionalRequirements(of symbol: Symbol) -> [Symbol]
+public func typesConforming(to symbol: Symbol) -> [Symbol]
 ```
 
 ## conditionalCounterparts(of:)
 
 ``` swift
 public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
-```
-
-## typesInherited(by:)
-
-``` swift
-public func typesInherited(by symbol: Symbol) -> [Symbol]
 ```

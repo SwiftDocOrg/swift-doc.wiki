@@ -6,7 +6,7 @@ public struct SourceFile: Hashable, Codable
 
 ## Inheritance
 
-`Codable`, `Hashable`, [`Contextual`](Contextual)
+`Codable`, `Hashable`
 
 ## Initializers
 
@@ -18,12 +18,6 @@ public init(file url: URL, relativeTo directory: URL) throws
 
 ## Properties
 
-## imports
-
-``` swift
-let imports: [Import]
-```
-
 ## path
 
 ``` swift
@@ -34,4 +28,10 @@ let path: String
 
 ``` swift
 let symbols: [Symbol]
+```
+
+## imports
+
+``` swift
+let imports: [Import]
 ```

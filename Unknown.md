@@ -6,9 +6,15 @@ public struct Unknown: Hashable, Codable
 
 ## Inheritance
 
-[`API`](API), `Codable`, `Hashable`, `Type`
+[`API`](API), `Codable`, `Hashable`, [`Type`](Type)
 
 ## Properties
+
+## inheritance
+
+``` swift
+var inheritance: [String]
+```
 
 ## name
 

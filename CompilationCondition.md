@@ -6,7 +6,7 @@ public struct CompilationCondition: Hashable, Codable
 
 ## Inheritance
 
-`Codable`, [`Contextual`](Contextual), `CustomStringConvertible`, `Hashable`
+`Codable`, `CustomStringConvertible`, `Hashable`
 
 ## Properties
 

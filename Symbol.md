@@ -6,7 +6,7 @@ public final class Symbol
 
 ## Inheritance
 
-`Codable`, `Comparable`, [`Contextual`](Contextual), `Equatable`, `Hashable`
+`Codable`, `Comparable`, `Equatable`, `Hashable`
 
 ## Nested Type Aliases
 
@@ -18,12 +18,6 @@ public typealias ID = Identifier
 
 ## Initializers
 
-## init(file:relativeTo:)
-
-``` swift
-public init(file url: URL, relativeTo directory: URL) throws
-```
-
 ## init(from:)
 
 ``` swift
@@ -31,24 +25,6 @@ public convenience init(from decoder: Decoder) throws
 ```
 
 ## Properties
-
-## path
-
-``` swift
-let path: String
-```
-
-## symbols
-
-``` swift
-let symbols: [Symbol]
-```
-
-## imports
-
-``` swift
-let imports: [Import]
-```
 
 ## api
 

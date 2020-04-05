@@ -17,9 +17,3 @@ var genericParameters: [GenericParameter]
 ``` swift
 var genericRequirements: [GenericRequirement]
 ```
-
-## Type
-
-``` swift
-public protocol Type: API
-```

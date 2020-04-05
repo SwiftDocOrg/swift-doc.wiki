@@ -33,27 +33,3 @@ var name: String
 ``` swift
 var keyword: String
 ```
-
-## nonAccessModifiers
-
-``` swift
-var nonAccessModifiers: [Modifier]
-```
-
-## name
-
-``` swift
-var name: String
-```
-
-## name
-
-``` swift
-var name: String
-```
-
-## name
-
-``` swift
-var name: String
-```

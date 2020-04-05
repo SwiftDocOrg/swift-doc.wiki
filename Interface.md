@@ -1,5 +1,3 @@
-# Interface
-
 ``` swift
 public final class Interface: Codable
 ```

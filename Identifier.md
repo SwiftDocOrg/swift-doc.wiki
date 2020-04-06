@@ -10,19 +10,19 @@ public struct Identifier: Hashable
 
 ## Properties
 
-## pathComponents
+### `pathComponents`
 
 ``` swift
 let pathComponents: [String]
 ```
 
-## name
+### `name`
 
 ``` swift
 let name: String
 ```
 
-## description
+### `description`
 
 ``` swift
 var description: String
@@ -30,7 +30,7 @@ var description: String
 
 ## Methods
 
-## matches(\_:)
+### `matches(_:)`
 
 ``` swift
 public func matches(_ string: String) -> Bool

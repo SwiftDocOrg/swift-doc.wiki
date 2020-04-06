@@ -10,25 +10,25 @@ public struct Relationship: Hashable, Codable
 
 ## Properties
 
-## subject
+### `subject`
 
 ``` swift
 let subject: Symbol
 ```
 
-## predicate
+### `predicate`
 
 ``` swift
 let predicate: Predicate
 ```
 
-## object
+### `object`
 
 ``` swift
 let object: Symbol
 ```
 
-## description
+### `description`
 
 ``` swift
 var description: String

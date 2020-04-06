@@ -10,13 +10,13 @@ public final class Module: Codable
 
 ## Initializers
 
-## init(name:sourceFiles:)
+### `init(name:sourceFiles:)`
 
 ``` swift
 public required init(name: String = "Anonymous", sourceFiles: [SourceFile])
 ```
 
-## init(name:paths:)
+### `init(name:paths:)`
 
 ``` swift
 public convenience init(name: String = "Anonymous", paths: [String]) throws
@@ -24,24 +24,20 @@ public convenience init(name: String = "Anonymous", paths: [String]) throws
 
 ## Properties
 
-## name
+### `name`
 
 ``` swift
 let name: String
 ```
 
-## sourceFiles
+### `sourceFiles`
 
 ``` swift
 let sourceFiles: [SourceFile]
 ```
 
-## interface
+### `interface`
 
 ``` swift
-var interface: Interface = {
-        let imports = sourceFiles.flatMap { $0.imports }
-        let symbols = sourceFiles.flatMap { $0.symbols }
-        return Interface(imports: imports, symbols: symbols)
-    }()
+var interface: Interface
 ```

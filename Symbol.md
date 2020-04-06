@@ -10,7 +10,7 @@ public final class Symbol
 
 ## Nested Type Aliases
 
-## ID
+### `ID`
 
 ``` swift
 public typealias ID = Identifier
@@ -18,7 +18,7 @@ public typealias ID = Identifier
 
 ## Initializers
 
-## init(from:)
+### `init(from:)`
 
 ``` swift
 public convenience init(from decoder: Decoder) throws
@@ -26,71 +26,67 @@ public convenience init(from decoder: Decoder) throws
 
 ## Properties
 
-## api
+### `api`
 
 ``` swift
 let api: API
 ```
 
-## context
+### `context`
 
 ``` swift
 let context: [Contextual]
 ```
 
-## declaration
+### `declaration`
 
 ``` swift
 let declaration: String
 ```
 
-## documentation
+### `documentation`
 
 ``` swift
 let documentation: Documentation?
 ```
 
-## sourceLocation
+### `sourceLocation`
 
 ``` swift
 let sourceLocation: SourceLocation?
 ```
 
-## \`extension\`
+### `` `extension` ``
 
 ``` swift
-var `extension`: Extension? = context.compactMap { $0 as? Extension }.first
+var `extension`: Extension?
 ```
 
-## conditions
+### `conditions`
 
 ``` swift
-var conditions: [CompilationCondition] = context.compactMap { $0 as? CompilationCondition }
+var conditions: [CompilationCondition]
 ```
 
-## name
+### `name`
 
 ``` swift
 var name: String
 ```
 
-## id
+### `id`
 
 ``` swift
-var id: ID = {
-        Identifier(pathComponents: context.compactMap {
-            ($0 as? Symbol)?.name ?? ($0 as? Extension)?.extendedType
-        }, name: name)
-    }()
+var id: ID
 ```
 
-## isPublic
+### `isPublic`
 
 ``` swift
 var isPublic: Bool
 ```
 
-## isDocumented
+### `isDocumented`
 
 ``` swift
 var isDocumented: Bool
@@ -98,25 +94,25 @@ var isDocumented: Bool
 
 ## Methods
 
-## \==(lhs:rhs:)
+### `==(lhs:rhs:)`
 
 ``` swift
 public static func ==(lhs: Symbol, rhs: Symbol) -> Bool
 ```
 
-## \<(lhs:rhs:)
+### `<(lhs:rhs:)`
 
 ``` swift
 public static func <(lhs: Symbol, rhs: Symbol) -> Bool
 ```
 
-## hash(into:)
+### `hash(into:)`
 
 ``` swift
 public func hash(into hasher: inout Hasher)
 ```
 
-## encode(to:)
+### `encode(to:)`
 
 ``` swift
 public func encode(to encoder: Encoder) throws

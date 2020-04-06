@@ -10,31 +10,31 @@ public struct Unknown: Hashable, Codable
 
 ## Properties
 
-## inheritance
+### `inheritance`
 
 ``` swift
 var inheritance: [String]
 ```
 
-## name
+### `name`
 
 ``` swift
 let name: String
 ```
 
-## attributes
+### `attributes`
 
 ``` swift
 var attributes: [Attribute]
 ```
 
-## modifiers
+### `modifiers`
 
 ``` swift
 var modifiers: [Modifier]
 ```
 
-## keyword
+### `keyword`
 
 ``` swift
 var keyword: String

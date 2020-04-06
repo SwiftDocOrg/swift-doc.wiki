@@ -10,19 +10,19 @@ public struct CompilationCondition: Hashable, Codable
 
 ## Properties
 
-## block
+### `block`
 
 ``` swift
 let block: ConditionalCompilationBlock
 ```
 
-## branch
+### `branch`
 
 ``` swift
 let branch: ConditionalCompilationBlock.Branch
 ```
 
-## description
+### `description`
 
 ``` swift
 var description: String

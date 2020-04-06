@@ -10,43 +10,43 @@ public enum Predicate
 
 ## Enumeration Cases
 
-## memberOf
+### `memberOf`
 
 ``` swift
 case memberOf
 ```
 
-## conformsTo
+### `conformsTo`
 
 ``` swift
 case conformsTo
 ```
 
-## inheritsFrom
+### `inheritsFrom`
 
 ``` swift
 case inheritsFrom
 ```
 
-## defaultImplementationOf
+### `defaultImplementationOf`
 
 ``` swift
 case defaultImplementationOf
 ```
 
-## overrides
+### `overrides`
 
 ``` swift
 case overrides
 ```
 
-## requirementOf
+### `requirementOf`
 
 ``` swift
 case requirementOf
 ```
 
-## optionalRequirementOf
+### `optionalRequirementOf`
 
 ``` swift
 case optionalRequirementOf

@@ -10,7 +10,7 @@ public struct SourceFile: Hashable, Codable
 
 ## Initializers
 
-## init(file:relativeTo:)
+### `init(file:relativeTo:)`
 
 ``` swift
 public init(file url: URL, relativeTo directory: URL) throws
@@ -18,19 +18,19 @@ public init(file url: URL, relativeTo directory: URL) throws
 
 ## Properties
 
-## path
+### `path`
 
 ``` swift
 let path: String
 ```
 
-## symbols
+### `symbols`
 
 ``` swift
 let symbols: [Symbol]
 ```
 
-## imports
+### `imports`
 
 ``` swift
 let imports: [Import]

@@ -1,12 +1,8 @@
 # Interface
 
 ``` swift
-public final class Interface: Codable
+public final class Interface
 ```
-
-## Inheritance
-
-`Codable`
 
 ## Initializers
 
@@ -33,19 +29,19 @@ let symbols: [Symbol]
 ### `symbolsGroupedByIdentifier`
 
 ``` swift
-var symbolsGroupedByIdentifier: [Symbol.ID: [Symbol]]
+let symbolsGroupedByIdentifier: [Symbol.ID: [Symbol]]
 ```
 
 ### `symbolsGroupedByQualifiedName`
 
 ``` swift
-var symbolsGroupedByQualifiedName: [String: [Symbol]]
+let symbolsGroupedByQualifiedName: [String: [Symbol]]
 ```
 
 ### `topLevelSymbols`
 
 ``` swift
-var topLevelSymbols: [Symbol]
+let topLevelSymbols: [Symbol]
 ```
 
 ### `baseClasses`
@@ -63,19 +59,19 @@ var classHierarchies: [Symbol: Set<Symbol>]
 ### `relationships`
 
 ``` swift
-var relationships: [Relationship]
+let relationships: [Relationship]
 ```
 
 ### `relationshipsBySubject`
 
 ``` swift
-var relationshipsBySubject: [Symbol.ID: [Relationship]]
+let relationshipsBySubject: [Symbol.ID: [Relationship]]
 ```
 
 ### `relationshipsByObject`
 
 ``` swift
-var relationshipsByObject: [Symbol.ID: [Relationship]]
+let relationshipsByObject: [Symbol.ID: [Relationship]]
 ```
 
 ## Methods

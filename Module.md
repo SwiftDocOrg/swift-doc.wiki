@@ -1,12 +1,8 @@
 # Module
 
 ``` swift
-public final class Module: Codable
+public final class Module
 ```
-
-## Inheritance
-
-`Codable`
 
 ## Initializers
 
@@ -39,5 +35,5 @@ let sourceFiles: [SourceFile]
 ### `interface`
 
 ``` swift
-var interface: Interface
+let interface: Interface
 ```

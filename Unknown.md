@@ -6,7 +6,7 @@ public struct Unknown: Hashable, Codable
 
 ## Inheritance
 
-[`API`](API), `Codable`, `Hashable`, [`Type`](Type)
+[`API`](./API), `Codable`, `Hashable`, [`Type`](./Type)
 
 ## Properties
 

@@ -6,7 +6,7 @@ public protocol Type: API
 
 ## Inheritance
 
-[`API`](API)
+[`API`](./API)
 
 ## Requirements
 

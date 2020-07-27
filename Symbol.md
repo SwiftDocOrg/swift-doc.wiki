@@ -18,12 +18,6 @@ public typealias ID = Identifier
 
 ## Initializers
 
-### `init(api:context:declaration:documentation:sourceLocation:)`
-
-``` swift
-init(api: API, context: [Contextual], declaration: String?, documentation: Documentation?, sourceLocation: SourceLocation?)
-```
-
 ### `init(from:)`
 
 ``` swift

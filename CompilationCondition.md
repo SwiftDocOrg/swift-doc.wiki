@@ -8,14 +8,6 @@ public struct CompilationCondition: Hashable, Codable
 
 `Codable`, `CustomStringConvertible`, `Hashable`
 
-## Initializers
-
-### `init(block:branch:)`
-
-``` swift
-init(block: ConditionalCompilationBlock, branch: ConditionalCompilationBlock.Branch)
-```
-
 ## Properties
 
 ### `block`

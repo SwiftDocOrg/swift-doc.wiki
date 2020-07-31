@@ -59,7 +59,7 @@ let sourceLocation: SourceLocation?
 ### `` `extension` ``
 
 ``` swift
-var `extension`: Extension?
+var `extension`: Extension? = context.compactMap { $0 as? Extension }.first
 ```
 
 ### `conditions`

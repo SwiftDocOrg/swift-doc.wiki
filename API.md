@@ -1,7 +1,7 @@
 # API
 
 ``` swift
-public protocol API: Declaration
+public protocol API:​ Declaration
 ```
 
 ## Inheritance
@@ -13,23 +13,23 @@ public protocol API: Declaration
 ## attributes
 
 ``` swift
-var attributes: [Attribute]
+var attributes:​ [Attribute]
 ```
 
 ## modifiers
 
 ``` swift
-var modifiers: [Modifier]
+var modifiers:​ [Modifier]
 ```
 
 ## name
 
 ``` swift
-var name: String
+var name:​ String
 ```
 
 ## keyword
 
 ``` swift
-var keyword: String
+var keyword:​ String
 ```

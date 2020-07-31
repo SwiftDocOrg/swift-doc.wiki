@@ -9,11 +9,11 @@ public protocol Generic
 ## genericParameters
 
 ``` swift
-var genericParameters: [GenericParameter]
+var genericParameters:​ [GenericParameter]
 ```
 
 ## genericRequirements
 
 ``` swift
-var genericRequirements: [GenericRequirement]
+var genericRequirements:​ [GenericRequirement]
 ```

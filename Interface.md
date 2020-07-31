@@ -6,10 +6,10 @@ public final class Interface
 
 ## Initializers
 
-### `init(imports:symbols:)`
+### `init(imports:​symbols:​)`
 
 ``` swift
-public required init(imports: [Import], symbols: [Symbol])
+public required init(imports:​ [Import], symbols:​ [Symbol])
 ```
 
 ## Properties
@@ -17,109 +17,109 @@ public required init(imports: [Import], symbols: [Symbol])
 ### `imports`
 
 ``` swift
-let imports: [Import]
+let imports:​ [Import]
 ```
 
 ### `symbols`
 
 ``` swift
-let symbols: [Symbol]
+let symbols:​ [Symbol]
 ```
 
 ### `symbolsGroupedByIdentifier`
 
 ``` swift
-let symbolsGroupedByIdentifier: [Symbol.ID: [Symbol]]
+let symbolsGroupedByIdentifier:​ [Symbol.ID:​ [Symbol]]
 ```
 
 ### `symbolsGroupedByQualifiedName`
 
 ``` swift
-let symbolsGroupedByQualifiedName: [String: [Symbol]]
+let symbolsGroupedByQualifiedName:​ [String:​ [Symbol]]
 ```
 
 ### `topLevelSymbols`
 
 ``` swift
-let topLevelSymbols: [Symbol]
+let topLevelSymbols:​ [Symbol]
 ```
 
 ### `baseClasses`
 
 ``` swift
-var baseClasses: [Symbol]
+var baseClasses:​ [Symbol]
 ```
 
 ### `classHierarchies`
 
 ``` swift
-var classHierarchies: [Symbol: Set<Symbol>]
+var classHierarchies:​ [Symbol:​ Set<Symbol>]
 ```
 
 ### `relationships`
 
 ``` swift
-let relationships: [Relationship]
+let relationships:​ [Relationship]
 ```
 
 ### `relationshipsBySubject`
 
 ``` swift
-let relationshipsBySubject: [Symbol.ID: [Relationship]]
+let relationshipsBySubject:​ [Symbol.ID:​ [Relationship]]
 ```
 
 ### `relationshipsByObject`
 
 ``` swift
-let relationshipsByObject: [Symbol.ID: [Relationship]]
+let relationshipsByObject:​ [Symbol.ID:​ [Relationship]]
 ```
 
 ## Methods
 
-### `members(of:)`
+### `members(of:​)`
 
 ``` swift
-public func members(of symbol: Symbol) -> [Symbol]
+public func members(of symbol:​ Symbol) -> [Symbol]
 ```
 
-### `requirements(of:)`
+### `requirements(of:​)`
 
 ``` swift
-public func requirements(of symbol: Symbol) -> [Symbol]
+public func requirements(of symbol:​ Symbol) -> [Symbol]
 ```
 
-### `optionalRequirements(of:)`
+### `optionalRequirements(of:​)`
 
 ``` swift
-public func optionalRequirements(of symbol: Symbol) -> [Symbol]
+public func optionalRequirements(of symbol:​ Symbol) -> [Symbol]
 ```
 
-### `typesInherited(by:)`
+### `typesInherited(by:​)`
 
 ``` swift
-public func typesInherited(by symbol: Symbol) -> [Symbol]
+public func typesInherited(by symbol:​ Symbol) -> [Symbol]
 ```
 
-### `typesInheriting(from:)`
+### `typesInheriting(from:​)`
 
 ``` swift
-public func typesInheriting(from symbol: Symbol) -> [Symbol]
+public func typesInheriting(from symbol:​ Symbol) -> [Symbol]
 ```
 
-### `typesConformed(by:)`
+### `typesConformed(by:​)`
 
 ``` swift
-public func typesConformed(by symbol: Symbol) -> [Symbol]
+public func typesConformed(by symbol:​ Symbol) -> [Symbol]
 ```
 
-### `typesConforming(to:)`
+### `typesConforming(to:​)`
 
 ``` swift
-public func typesConforming(to symbol: Symbol) -> [Symbol]
+public func typesConforming(to symbol:​ Symbol) -> [Symbol]
 ```
 
-### `conditionalCounterparts(of:)`
+### `conditionalCounterparts(of:​)`
 
 ``` swift
-public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
+public func conditionalCounterparts(of symbol:​ Symbol) -> [Symbol]
 ```

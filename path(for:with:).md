@@ -1,11 +1,11 @@
-# path(for:with:)
+# path(for:​with:​)
 
 ``` swift
-public func path(for symbol: Symbol, with baseURL: String) -> String
+public func path(for symbol:​ Symbol, with baseURL:​ String) -> String
 ```
 
-# path(for:with:)
+# path(for:​with:​)
 
 ``` swift
-public func path(for identifier: CustomStringConvertible, with baseURL: String) -> String
+public func path(for identifier:​ CustomStringConvertible, with baseURL:​ String) -> String
 ```

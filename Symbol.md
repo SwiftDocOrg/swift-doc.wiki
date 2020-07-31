@@ -18,10 +18,10 @@ public typealias ID = Identifier
 
 ## Initializers
 
-### `init(from:)`
+### `init(from:​)`
 
 ``` swift
-public convenience init(from decoder: Decoder) throws
+public convenience init(from decoder:​ Decoder) throws
 ```
 
 ## Properties
@@ -29,91 +29,91 @@ public convenience init(from decoder: Decoder) throws
 ### `api`
 
 ``` swift
-let api: API
+let api:​ API
 ```
 
 ### `context`
 
 ``` swift
-let context: [Contextual]
+let context:​ [Contextual]
 ```
 
 ### `declaration`
 
 ``` swift
-let declaration: String
+let declaration:​ String
 ```
 
 ### `documentation`
 
 ``` swift
-let documentation: Documentation?
+let documentation:​ Documentation?
 ```
 
 ### `sourceLocation`
 
 ``` swift
-let sourceLocation: SourceLocation?
+let sourceLocation:​ SourceLocation?
 ```
 
 ### `` `extension` ``
 
 ``` swift
-var `extension`: Extension? = context.compactMap { $0 as? Extension }.first
+var `extension`:​ Extension? = context.compactMap { $0 as? Extension }.first
 ```
 
 ### `conditions`
 
 ``` swift
-var conditions: [CompilationCondition]
+var conditions:​ [CompilationCondition]
 ```
 
 ### `name`
 
 ``` swift
-var name: String
+var name:​ String
 ```
 
 ### `id`
 
 ``` swift
-var id: ID
+var id:​ ID
 ```
 
 ### `isPublic`
 
 ``` swift
-var isPublic: Bool
+var isPublic:​ Bool
 ```
 
 ### `isDocumented`
 
 ``` swift
-var isDocumented: Bool
+var isDocumented:​ Bool
 ```
 
 ## Methods
 
-### `==(lhs:rhs:)`
+### `==(lhs:​rhs:​)`
 
 ``` swift
-public static func ==(lhs: Symbol, rhs: Symbol) -> Bool
+public static func ==(lhs:​ Symbol, rhs:​ Symbol) -> Bool
 ```
 
-### `<(lhs:rhs:)`
+### `<(lhs:​rhs:​)`
 
 ``` swift
-public static func <(lhs: Symbol, rhs: Symbol) -> Bool
+public static func <(lhs:​ Symbol, rhs:​ Symbol) -> Bool
 ```
 
-### `hash(into:)`
+### `hash(into:​)`
 
 ``` swift
-public func hash(into hasher: inout Hasher)
+public func hash(into hasher:​ inout Hasher)
 ```
 
-### `encode(to:)`
+### `encode(to:​)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder:​ Encoder) throws
 ```

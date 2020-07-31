@@ -1,7 +1,7 @@
 # SourceFile
 
 ``` swift
-public struct SourceFile: Hashable, Codable
+public struct SourceFile:​ Hashable, Codable
 ```
 
 ## Inheritance
@@ -10,10 +10,10 @@ public struct SourceFile: Hashable, Codable
 
 ## Initializers
 
-### `init(file:relativeTo:)`
+### `init(file:​relativeTo:​)`
 
 ``` swift
-public init(file url: URL, relativeTo directory: URL) throws
+public init(file url:​ URL, relativeTo directory:​ URL) throws
 ```
 
 ## Properties
@@ -21,17 +21,17 @@ public init(file url: URL, relativeTo directory: URL) throws
 ### `path`
 
 ``` swift
-let path: String
+let path:​ String
 ```
 
 ### `symbols`
 
 ``` swift
-let symbols: [Symbol]
+let symbols:​ [Symbol]
 ```
 
 ### `imports`
 
 ``` swift
-let imports: [Import]
+let imports:​ [Import]
 ```

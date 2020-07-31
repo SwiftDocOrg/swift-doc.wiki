@@ -26,7 +26,7 @@
 <details>
 <summary>Global Functions</summary>
 
-  - [path(for:with:)](./path\(for:with:\))
-  - [route(for:)](./route\(for:\))
+  - [path(for:​with:​)](./path\(for:​with:​\))
+  - [route(for:​)](./route\(for:​\))
 
 </details>

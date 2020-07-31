@@ -1,7 +1,7 @@
 # Unknown
 
 ``` swift
-public struct Unknown: Hashable, Codable
+public struct Unknown:​ Hashable, Codable
 ```
 
 ## Inheritance
@@ -13,29 +13,29 @@ public struct Unknown: Hashable, Codable
 ### `inheritance`
 
 ``` swift
-var inheritance: [String]
+var inheritance:​ [String]
 ```
 
 ### `name`
 
 ``` swift
-let name: String
+let name:​ String
 ```
 
 ### `attributes`
 
 ``` swift
-var attributes: [Attribute]
+var attributes:​ [Attribute]
 ```
 
 ### `modifiers`
 
 ``` swift
-var modifiers: [Modifier]
+var modifiers:​ [Modifier]
 ```
 
 ### `keyword`
 
 ``` swift
-var keyword: String
+var keyword:​ String
 ```

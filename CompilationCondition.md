@@ -1,7 +1,7 @@
 # CompilationCondition
 
 ``` swift
-public struct CompilationCondition:​ Hashable, Codable
+public struct CompilationCondition: Hashable, Codable
 ```
 
 ## Inheritance
@@ -13,17 +13,17 @@ public struct CompilationCondition:​ Hashable, Codable
 ### `block`
 
 ``` swift
-let block:​ ConditionalCompilationBlock
+let block: ConditionalCompilationBlock
 ```
 
 ### `branch`
 
 ``` swift
-let branch:​ ConditionalCompilationBlock.Branch
+let branch: ConditionalCompilationBlock.Branch
 ```
 
 ### `description`
 
 ``` swift
-var description:​ String
+var description: String
 ```

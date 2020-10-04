@@ -6,14 +6,14 @@ public protocol Generic
 
 ## Requirements
 
-## genericParameters
+### genericParameters
 
 ``` swift
-var genericParameters:​ [GenericParameter]
+var genericParameters: [GenericParameter]
 ```
 
-## genericRequirements
+### genericRequirements
 
 ``` swift
-var genericRequirements:​ [GenericRequirement]
+var genericRequirements: [GenericRequirement]
 ```

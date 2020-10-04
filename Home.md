@@ -19,7 +19,7 @@
 
 # Global Functions
 
-  - [route(for:​)](./route\(for:​\))
-  - [route(for:​)](./route\(for:​\))
-  - [path(for:​with:​)](./path\(for:​with:​\))
-  - [path(for:​with:​)](./path\(for:​with:​\))
+  - [route(for:​)](./route\(for:\))
+  - [route(for:​)](./route\(for:\))
+  - [path(for:​with:​)](./path\(for:with:\))
+  - [path(for:​with:​)](./path\(for:with:\))

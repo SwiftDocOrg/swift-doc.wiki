@@ -1,7 +1,7 @@
 # Identifier
 
 ``` swift
-public struct Identifier:​ Hashable
+public struct Identifier: Hashable
 ```
 
 ## Inheritance
@@ -13,25 +13,25 @@ public struct Identifier:​ Hashable
 ### `pathComponents`
 
 ``` swift
-let pathComponents:​ [String]
+let pathComponents: [String]
 ```
 
 ### `name`
 
 ``` swift
-let name:​ String
+let name: String
 ```
 
 ### `description`
 
 ``` swift
-var description:​ String
+var description: String
 ```
 
 ## Methods
 
-### `matches(_:​)`
+### `matches(_:)`
 
 ``` swift
-public func matches(_ string:​ String) -> Bool
+public func matches(_ string: String) -> Bool
 ```

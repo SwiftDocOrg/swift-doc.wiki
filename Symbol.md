@@ -41,7 +41,7 @@ let context: [Contextual]
 ### `declaration`
 
 ``` swift
-let declaration: String
+let declaration: [Token]
 ```
 
 ### `documentation`

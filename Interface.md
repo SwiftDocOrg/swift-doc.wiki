@@ -123,3 +123,9 @@ public func typesConforming(to symbol: Symbol) -> [Symbol]
 ``` swift
 public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
 ```
+
+### `defaultImplementations(of:)`
+
+``` swift
+public func defaultImplementations(of symbol: Symbol) -> [Symbol]
+```

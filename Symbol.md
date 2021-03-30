@@ -50,10 +50,16 @@ let declaration: [Token]
 let documentation: Documentation?
 ```
 
+### `sourceRange`
+
+``` swift
+let sourceRange: SourceRange?
+```
+
 ### `sourceLocation`
 
 ``` swift
-let sourceLocation: SourceLocation?
+var sourceLocation: SourceLocation?
 ```
 
 ### `` `extension` ``
@@ -84,6 +90,18 @@ var id: ID
 
 ``` swift
 var isPublic: Bool
+```
+
+### `isPrivate`
+
+``` swift
+var isPrivate: Bool
+```
+
+### `isInternal`
+
+``` swift
+var isInternal: Bool
 ```
 
 ### `isDocumented`

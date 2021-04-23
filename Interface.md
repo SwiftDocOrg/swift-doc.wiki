@@ -44,6 +44,12 @@ let symbolsGroupedByQualifiedName: [String: [Symbol]]
 let topLevelSymbols: [Symbol]
 ```
 
+### `functionsByOperator`
+
+``` swift
+var functionsByOperator: [Symbol: Set<Symbol>]
+```
+
 ### `baseClasses`
 
 ``` swift

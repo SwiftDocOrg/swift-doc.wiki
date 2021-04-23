@@ -86,6 +86,12 @@ var conditions: [CompilationCondition]
 var name: String
 ```
 
+### `kind`
+
+``` swift
+var kind: String
+```
+
 ### `isPublic`
 
 ``` swift

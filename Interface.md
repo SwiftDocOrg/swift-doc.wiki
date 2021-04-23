@@ -129,3 +129,9 @@ public func conditionalCounterparts(of symbol: Symbol) -> [Symbol]
 ``` swift
 public func defaultImplementations(of symbol: Symbol) -> [Symbol]
 ```
+
+### `symbols(named:resolvingTypealiases:)`
+
+``` swift
+public func symbols(named name: String, resolvingTypealiases: Bool) -> [Symbol]
+```

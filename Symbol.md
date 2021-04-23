@@ -6,7 +6,7 @@ public final class Symbol
 
 ## Inheritance
 
-`Codable`, `Comparable`, `Equatable`, `Hashable`
+`Codable`, `Comparable`, `CustomDebugStringConvertible`, `Equatable`, `Hashable`
 
 ## Nested Type Aliases
 
@@ -25,6 +25,12 @@ public convenience init(from decoder: Decoder) throws
 ```
 
 ## Properties
+
+### `id`
+
+``` swift
+let id: ID
+```
 
 ### `api`
 
@@ -80,12 +86,6 @@ var conditions: [CompilationCondition]
 var name: String
 ```
 
-### `id`
-
-``` swift
-var id: ID
-```
-
 ### `isPublic`
 
 ``` swift
@@ -108,6 +108,12 @@ var isInternal: Bool
 
 ``` swift
 var isDocumented: Bool
+```
+
+### `debugDescription`
+
+``` swift
+var debugDescription: String
 ```
 
 ## Methods

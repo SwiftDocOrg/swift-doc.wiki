@@ -8,18 +8,32 @@ public struct Identifier: Hashable
 
 `CustomStringConvertible`, `Hashable`
 
-## Properties
+## Initializers
 
-### `pathComponents`
+### `init(context:name:)`
 
 ``` swift
-let pathComponents: [String]
+public init(context: [String], name: String)
+```
+
+## Properties
+
+### `context`
+
+``` swift
+let context: [String]
 ```
 
 ### `name`
 
 ``` swift
 let name: String
+```
+
+### `pathComponents`
+
+``` swift
+let pathComponents: [String]
 ```
 
 ### `description`
@@ -34,4 +48,16 @@ var description: String
 
 ``` swift
 public func matches(_ string: String) -> Bool
+```
+
+### `matches(_:)`
+
+``` swift
+public func matches(_ pathComponents: [Substring]) -> Bool
+```
+
+### `matches(_:)`
+
+``` swift
+public func matches(_ pathComponents: [String]) -> Bool
 ```

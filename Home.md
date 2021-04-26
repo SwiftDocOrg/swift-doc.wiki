@@ -1,13 +1,13 @@
 # Types
 
-  - [CompilationCondition](./CompilationCondition)
-  - [Identifier](./Identifier)
   - [Interface](./Interface)
   - [Module](./Module)
-  - [Relationship](./Relationship)
-  - [Relationship.Predicate](./Relationship_Predicate)
-  - [SourceFile](./SourceFile)
   - [Symbol](./Symbol)
+  - [Relationship.Predicate](./Relationship_Predicate)
+  - [CompilationCondition](./CompilationCondition)
+  - [Identifier](./Identifier)
+  - [Relationship](./Relationship)
+  - [SourceFile](./SourceFile)
   - [Unknown](./Unknown)
 
 # Protocols
@@ -17,9 +17,14 @@
   - [Type](./Type)
   - [Contextual](./Contextual)
 
-# Global Functions
+# Extensions
 
-  - [route(for:​)](./route\(for:\))
-  - [route(for:​)](./route\(for:\))
-  - [path(for:​with:​)](./path\(for:with:\))
-  - [path(for:​with:​)](./path\(for:with:\))
+  - [FileHandle](./FileHandle)
+  - [Function](./Function)
+  - [Initializer](./Initializer)
+  - [Operator.Kind](./Operator_Kind)
+  - [RandomAccessCollection](./RandomAccessCollection)
+  - [SourceLocation](./SourceLocation)
+  - [SourceRange](./SourceRange)
+  - [Subscript](./Subscript)
+  - [URL](./URL)

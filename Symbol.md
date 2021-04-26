@@ -1,7 +1,7 @@
 # Symbol
 
 ``` swift
-public final class Symbol
+public final class Symbol 
 ```
 
 ## Inheritance
@@ -21,7 +21,7 @@ public typealias ID = Identifier
 ### `init(from:)`
 
 ``` swift
-public convenience init(from decoder: Decoder) throws
+public convenience init(from decoder: Decoder) throws 
 ```
 
 ## Properties
@@ -29,121 +29,124 @@ public convenience init(from decoder: Decoder) throws
 ### `id`
 
 ``` swift
-let id: ID
+public let id: ID
 ```
 
 ### `api`
 
 ``` swift
-let api: API
+public let api: API
 ```
 
 ### `context`
 
 ``` swift
-let context: [Contextual]
+public let context: [Contextual]
 ```
 
 ### `declaration`
 
 ``` swift
-let declaration: [Token]
+public let declaration: [Token]
 ```
 
 ### `documentation`
 
 ``` swift
-let documentation: Documentation?
+public let documentation: Documentation?
 ```
 
 ### `sourceRange`
 
 ``` swift
-let sourceRange: SourceRange?
+public let sourceRange: SourceRange?
 ```
 
 ### `sourceLocation`
 
 ``` swift
-var sourceLocation: SourceLocation?
+@available(swift, deprecated: 0.0.1, message: "Use sourceRange instead")
+    public var sourceLocation: SourceLocation? 
 ```
 
 ### `` `extension` ``
 
 ``` swift
-var `extension`: Extension? = context.compactMap { $0 as? Extension }.first
+public private(set) lazy var `extension`: Extension? = context.compactMap { $0 as? Extension }.first
 ```
 
 ### `conditions`
 
 ``` swift
-var conditions: [CompilationCondition]
+public private(set) lazy var conditions: [CompilationCondition] 
 ```
 
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ### `kind`
 
 ``` swift
-var kind: String
+public var kind: String 
 ```
 
 ### `isPublic`
 
 ``` swift
-var isPublic: Bool
+public var isPublic: Bool 
 ```
 
 ### `isPrivate`
 
 ``` swift
-var isPrivate: Bool
+public var isPrivate: Bool 
 ```
 
 ### `isInternal`
 
 ``` swift
-var isInternal: Bool
+public var isInternal: Bool 
 ```
 
 ### `isDocumented`
 
 ``` swift
-var isDocumented: Bool
+public var isDocumented: Bool 
 ```
 
 ### `debugDescription`
 
 ``` swift
-var debugDescription: String
+public var debugDescription: String 
 ```
 
 ## Methods
 
-### `==(lhs:rhs:)`
-
-``` swift
-public static func ==(lhs: Symbol, rhs: Symbol) -> Bool
-```
-
-### `<(lhs:rhs:)`
-
-``` swift
-public static func <(lhs: Symbol, rhs: Symbol) -> Bool
-```
-
 ### `hash(into:)`
 
 ``` swift
-public func hash(into hasher: inout Hasher)
+public func hash(into hasher: inout Hasher) 
 ```
 
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
+```
+
+## Operators
+
+### `==`
+
+``` swift
+public static func == (lhs: Symbol, rhs: Symbol) -> Bool 
+```
+
+### `<`
+
+``` swift
+public static func < (lhs: Symbol, rhs: Symbol) -> Bool 
 ```

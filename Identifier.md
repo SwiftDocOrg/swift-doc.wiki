@@ -1,7 +1,7 @@
 # Identifier
 
 ``` swift
-public struct Identifier: Hashable
+public struct Identifier: Hashable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Identifier: Hashable
 ### `init(context:name:)`
 
 ``` swift
-public init(context: [String], name: String)
+public init(context: [String], name: String) 
 ```
 
 ## Properties
@@ -21,25 +21,25 @@ public init(context: [String], name: String)
 ### `context`
 
 ``` swift
-let context: [String]
+public let context: [String]
 ```
 
 ### `name`
 
 ``` swift
-let name: String
+public let name: String
 ```
 
 ### `pathComponents`
 
 ``` swift
-let pathComponents: [String]
+public let pathComponents: [String]
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```
 
 ## Methods
@@ -47,17 +47,17 @@ var description: String
 ### `matches(_:)`
 
 ``` swift
-public func matches(_ string: String) -> Bool
+public func matches(_ string: String) -> Bool 
 ```
 
 ### `matches(_:)`
 
 ``` swift
-public func matches(_ pathComponents: [Substring]) -> Bool
+public func matches(_ pathComponents: [Substring]) -> Bool 
 ```
 
 ### `matches(_:)`
 
 ``` swift
-public func matches(_ pathComponents: [String]) -> Bool
+public func matches(_ pathComponents: [String]) -> Bool 
 ```

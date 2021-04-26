@@ -1,5 +1,5 @@
 # Contextual
 
 ``` swift
-public protocol Contextual
+public protocol Contextual 
 ```

@@ -1,7 +1,7 @@
 # Relationship
 
 ``` swift
-public struct Relationship: Hashable, Codable
+public struct Relationship: Hashable, Codable 
 ```
 
 ## Inheritance
@@ -13,23 +13,23 @@ public struct Relationship: Hashable, Codable
 ### `subject`
 
 ``` swift
-let subject: Symbol
+public let subject: Symbol
 ```
 
 ### `predicate`
 
 ``` swift
-let predicate: Predicate
+public let predicate: Predicate
 ```
 
 ### `object`
 
 ``` swift
-let object: Symbol
+public let object: Symbol
 ```
 
 ### `description`
 
 ``` swift
-var description: String
+public var description: String 
 ```

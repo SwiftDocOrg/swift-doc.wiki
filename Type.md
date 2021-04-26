@@ -1,7 +1,7 @@
 # Type
 
 ``` swift
-public protocol Type: API
+public protocol Type: API 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public protocol Type: API
 ### inheritance
 
 ``` swift
-var inheritance: [String]
+var inheritance: [String] 
 ```
 
 ### name
 
 ``` swift
-var name: String
+var name: String 
 ```

@@ -1,7 +1,7 @@
 # Relationship.Predicate
 
 ``` swift
-public enum Predicate
+public enum Predicate: String, Hashable, Codable 
 ```
 
 ## Inheritance

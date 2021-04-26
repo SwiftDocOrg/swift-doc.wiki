@@ -1,7 +1,7 @@
 # Module
 
 ``` swift
-public final class Module
+public final class Module 
 ```
 
 ## Initializers
@@ -9,13 +9,13 @@ public final class Module
 ### `init(name:sourceFiles:)`
 
 ``` swift
-public required init(name: String = "Anonymous", sourceFiles: [SourceFile])
+public required init(name: String = "Anonymous", sourceFiles: [SourceFile]) 
 ```
 
 ### `init(name:paths:)`
 
 ``` swift
-public convenience init(name: String = "Anonymous", paths: [String]) throws
+public convenience init(name: String = "Anonymous", paths: [String]) throws 
 ```
 
 ## Properties
@@ -23,17 +23,17 @@ public convenience init(name: String = "Anonymous", paths: [String]) throws
 ### `name`
 
 ``` swift
-let name: String
+public let name: String
 ```
 
 ### `sourceFiles`
 
 ``` swift
-let sourceFiles: [SourceFile]
+public let sourceFiles: [SourceFile]
 ```
 
 ### `interface`
 
 ``` swift
-let interface: Interface
+public let interface: Interface
 ```

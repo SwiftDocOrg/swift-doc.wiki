@@ -1,35 +1,43 @@
 # API
 
 ``` swift
-public protocol API: Declaration
+public protocol API: Declaration 
 ```
 
 ## Inheritance
 
 `Declaration`
 
+## Default Implementations
+
+### `nonAccessModifiers`
+
+``` swift
+public var nonAccessModifiers: [Modifier] 
+```
+
 ## Requirements
 
 ### attributes
 
 ``` swift
-var attributes: [Attribute]
+var attributes: [Attribute] 
 ```
 
 ### modifiers
 
 ``` swift
-var modifiers: [Modifier]
+var modifiers: [Modifier] 
 ```
 
 ### name
 
 ``` swift
-var name: String
+var name: String 
 ```
 
 ### keyword
 
 ``` swift
-var keyword: String
+var keyword: String 
 ```

@@ -24,9 +24,16 @@
 </details>
 
 <details>
-<summary>Global Functions</summary>
+<summary>Extensions</summary>
 
-  - [path(for:with:)](./path\(for:with:\))
-  - [route(for:)](./route\(for:\))
+  - [FileHandle](./FileHandle)
+  - [Function](./Function)
+  - [Initializer](./Initializer)
+  - [Operator.Kind](./Operator.Kind)
+  - [RandomAccessCollection](./RandomAccessCollection)
+  - [SourceLocation](./SourceLocation)
+  - [SourceRange](./SourceRange)
+  - [Subscript](./Subscript)
+  - [URL](./URL)
 
 </details>

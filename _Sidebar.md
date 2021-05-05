@@ -24,6 +24,15 @@
 </details>
 
 <details>
+<summary>Global Functions</summary>
+
+  - [path(for:)](./path\(for:\))
+  - [path(for:with:)](./path\(for:with:\))
+  - [route(for:)](./route\(for:\))
+
+</details>
+
+<details>
 <summary>Extensions</summary>
 
   - [FileHandle](./FileHandle)

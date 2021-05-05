@@ -17,6 +17,14 @@
   - [Type](./Type)
   - [Contextual](./Contextual)
 
+# Global Functions
+
+  - [route(for:​)](./route\(for:\))
+  - [route(for:​)](./route\(for:\))
+  - [path(for:​with:​)](./path\(for:with:\))
+  - [path(for:​with:​)](./path\(for:with:\))
+  - [path(for:​)](./path\(for:\))
+
 # Extensions
 
   - [FileHandle](./FileHandle)
